@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Me perdoa, minha vida.</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#080808;color:#f5f5f5;
+ font-family:Georgia,serif;
+ min-height:100vh;line-height:1.8;
+}
+main{max-width:720px;margin:auto;padding:65px 25px}
+.tag{color:#c52b36;letter-spacing:5px;font:11px Arial;text-transform:uppercase}
+h1{font-size:clamp(38px,9vw,65px);line-height:1.12;margin:30px 0}
+h1 span{color:#bd2632}
+.line{width:55px;height:2px;background:#bd2632;margin:35px 0}
+p{color:#c7c7c7;font-size:17px;margin:22px 0}
+strong{color:white}
+section{margin-top:65px}
+h2{font-size:25px;margin-bottom:20px}
+button{
+ background:#b52230;color:white;border:0;
+ padding:16px 25px;font-size:14px;
+ cursor:pointer;margin-top:20px;
+}
+button:hover{background:#d12d3c}
+#carta{display:none;border-left:2px solid #b52230;padding:20px;margin-top:25px}
+footer{margin-top:80px;color:#777;font:12px Arial;letter-spacing:2px}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">JAPA & TH · UMA CONVERSA DE CORAÇÃO</div>
+
+<h1>Me perdoa,<br><span>minha vida.</span></h1>
+
+<div class="line"></div>
+
+<p>Eu não sei exatamente como começar esse texto, mas sei que preciso falar com você. E dessa vez eu não quero fugir das minhas próprias atitudes.</p>
+
+<p>Amor, eu sei que tenho meus erros. Sei que existem atitudes minhas que machucam, que cansam e que fazem você questionar coisas que nunca deveriam precisar ser questionadas.</p>
+
+<p>Eu tenho consciência de que muitas vezes deixei minha cabeça, meus problemas e minhas próprias confusões tomarem conta de mim. E, em vez de conversar, acabei me fechando, me afastando e agindo de maneiras que não são justas com você.</p>
+
+<section>
+<h2>Sobre ontem...</h2>
+
+<p>Eu sei que desaparecer daquele jeito, ficar sem dar notícias até hoje, não foi certo. Eu posso ter meus momentos difíceis, posso precisar de um tempo pra organizar minha cabeça, mas nada disso justifica deixar você preocupada sem saber o que está acontecendo.</p>
+
+<p>Você não merece ficar imaginando mil coisas por causa do meu silêncio. Não merece sentir que precisa correr atrás de alguém que deveria estar fazendo questão de estar presente.</p>
+
+<p>Eu deveria ter conversado. Deveria ter avisado. Deveria ter tido responsabilidade com os sentimentos de quem eu digo amar.</p>
+</section>
+
+<section>
+<h2>Eu não quero continuar assim.</h2>
+
+<p>Minha vida, eu não quero usar meu passado, minhas dificuldades ou meus pensamentos como desculpa para continuar repetindo atitudes erradas.</p>
+
+<p>Eu sei que pedir perdão é fácil. Difícil é mudar aquilo que levou alguém a precisar pedir perdão. E é justamente isso que eu quero aprender a fazer.</p>
+
+<p>Quero aprender a conversar antes de me afastar. Quero aprender a explicar quando não estiver bem, em vez de simplesmente sumir. Quero pensar melhor antes de agir e entender que minhas atitudes também têm consequências pra quem está comigo.</p>
+
+<p>Não estou dizendo que vou me transformar em alguém perfeito da noite pro dia. Estou dizendo que não quero mais tratar meus erros como se fossem coisas inevitáveis.</p>
+</section>
+
+<section>
+<h2>Você não tem que me salvar.</h2>
+
+<p>Eu te amo, princesa. Mas amar você também significa entender que você tem seus próprios sentimentos, seus próprios limites e suas próprias dificuldades.</p>
+
+<p>Você não tem a obrigação de consertar tudo que existe em mim. Não tem que carregar minhas confusões e muito menos aceitar atitudes que te machucam só porque conhece minhas dificuldades.</p>
+
+<p>Eu quero ser alguém que acrescenta na sua vida, não alguém que faz você perder a paz tentando entender o que aconteceu comigo.</p>
+</section>
+
+<section>
+<h2>Eu ainda escolho nós.</h2>
+
+<p>Eu escolho você, amor. Não apenas nos dias bons, quando tudo está tranquilo e parece fácil. Eu escolho construir algo verdadeiro, com conversa, respeito, responsabilidade e maturidade.</p>
+
+<p>Não quero que você confie em mim só porque escrevi palavras bonitas. Quero que, com o tempo, minhas atitudes consigam demonstrar aquilo que estou tentando explicar aqui.</p>
+
+<p>Não quero te prometer um futuro perfeito. Quero ter responsabilidade pelo presente e fazer minha parte para que nosso futuro seja melhor.</p>
+</section>
+
+<section>
+<h2>Uma última coisa...</h2>
+
+<p>Eu sinto muito por ter te preocupado, por ter me afastado e por todas as vezes em que minhas atitudes foram diferentes do amor que digo sentir por você.</p>
+
+<p>Me perdoa, minha vida. Não porque eu escrevi tudo isso, não porque estou com medo de perder você, mas porque reconheço que errei e que você não merecia passar por isso.</p>
+
+<p>Eu não quero cobrar que você esqueça, nem exigir que tudo fique bem imediatamente. Quero respeitar seu tempo e demonstrar, através das minhas escolhas, que estou disposto a fazer diferente.</p>
+
+<p><strong>Eu te amo. E quero aprender a cuidar melhor desse amor, começando pelas minhas próprias atitudes.</strong></p>
+</section>
+
+<section>
+<h2>Tem mais uma coisa que eu queria te dizer...</h2>
+<button onclick="document.getElementById('carta').style.display='block';this.style.display='none'">
+ABRIR MINHA ÚLTIMA CARTA ❤️
+</button>
+
+<div id="carta">
+<p>Minha princesa, eu sei que não sou o homem mais fácil do mundo. Tenho muito a aprender, muito a corrigir e muita coisa dentro de mim que preciso resolver.</p>
+
+<p>Mas não quero que você conheça apenas minhas palavras. Quero que conheça minhas mudanças. Quero que veja no dia a dia que eu entendi o peso das minhas atitudes.</p>
+
+<p>Obrigado por estar na minha vida. Desculpa pelas vezes em que eu não soube demonstrar da maneira certa o quanto você é importante pra mim.</p>
+
+<p>Com amor, do seu TH. ❤️</p>
+</div>
+</section>
+
+<footer>JAPA & TH · FEITO COM AMOR, SINCERIDADE E RESPONSABILIDADE.</footer>
+</main>
+</body>
+</html>
